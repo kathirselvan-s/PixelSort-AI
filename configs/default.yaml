@@ -1,0 +1,34 @@
+preset: balanced
+mode: link            # copy | link | move
+workers: auto
+device: auto          # auto | cuda | cpu
+image_size: 1024
+tiles: [3, 3]
+patch_size: 224
+top_tile_ratio: 0.35
+center_weight: 0.35
+batch_size: 64
+model_path: artifacts/photosort_hybrid.onnx
+model_version: v0.1.0
+calibration_path: artifacts/calibration.json
+enable_cascade: true
+resume: false
+dry_run: false
+recursive: false
+
+thresholds:
+  # Stage A (classical) confident bounds
+  stage_a_sharp_laplacian_min: 750.0
+  stage_a_sharp_tenengrad_min: 1400.0
+  stage_a_blurry_laplacian_max: 25.0
+  stage_a_blurry_tenengrad_max: 90.0
+  stage_a_exposure_ok_clip_max: 0.05
+  stage_a_under_mean_luma_max: 42.0
+  stage_a_over_mean_luma_min: 225.0
+  under_clip_pct: 0.25
+  over_clip_pct: 0.20
+
+  # Stage B / fused decision thresholds
+  sharp_min: 0.70
+  slight_min: 0.40
+  confidence_min: 0.60

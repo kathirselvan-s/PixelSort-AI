@@ -1,0 +1,12 @@
+preset: lenient
+thresholds:
+  stage_a_sharp_laplacian_min: 500.0
+  stage_a_sharp_tenengrad_min: 950.0
+  stage_a_blurry_laplacian_max: 15.0
+  stage_a_blurry_tenengrad_max: 60.0
+  stage_a_exposure_ok_clip_max: 0.08
+  under_clip_pct: 0.35
+  over_clip_pct: 0.28
+  sharp_min: 0.58
+  slight_min: 0.30
+  confidence_min: 0.52

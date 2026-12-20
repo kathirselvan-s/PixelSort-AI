@@ -1,0 +1,12 @@
+preset: strict
+thresholds:
+  stage_a_sharp_laplacian_min: 1050.0
+  stage_a_sharp_tenengrad_min: 1900.0
+  stage_a_blurry_laplacian_max: 40.0
+  stage_a_blurry_tenengrad_max: 130.0
+  stage_a_exposure_ok_clip_max: 0.03
+  under_clip_pct: 0.18
+  over_clip_pct: 0.15
+  sharp_min: 0.80
+  slight_min: 0.50
+  confidence_min: 0.68

@@ -1,0 +1,8 @@
+{
+  "sharp_temperature": 0.3415997624397278,
+  "exposure_temperature": 0.3573940396308899,
+  "ece_sharp_before": 0.04118,
+  "ece_sharp_after": 0.00374,
+  "ece_exposure_before": 0.03004,
+  "ece_exposure_after": 5e-05
+}

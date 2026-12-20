@@ -1,0 +1,90 @@
+{
+  "variant": "rgb_only",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "train_samples": 1260,
+  "val_samples": 270,
+  "best_epoch": 5,
+  "best_val_combined_f1": 0.998,
+  "train_time_sec": 49.44,
+  "calibration": {
+    "sharp_temperature": 0.5207035541534424,
+    "exposure_temperature": 0.31563085317611694,
+    "ece_sharp_before": 0.03011,
+    "ece_sharp_after": 0.00258,
+    "ece_exposure_before": 0.03423,
+    "ece_exposure_after": 6e-05
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3954,
+      "val_sharp_f1": 0.7341,
+      "val_exposure_f1": 0.9533,
+      "val_combined_f1": 0.8437
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5514,
+      "val_sharp_f1": 0.9688,
+      "val_exposure_f1": 0.9769,
+      "val_combined_f1": 0.9729
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.467,
+      "val_sharp_f1": 0.9734,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9867
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4302,
+      "val_sharp_f1": 0.9719,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.986
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3875,
+      "val_sharp_f1": 0.996,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.998
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3837,
+      "val_sharp_f1": 0.9853,
+      "val_exposure_f1": 0.9221,
+      "val_combined_f1": 0.9537
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3794,
+      "val_sharp_f1": 0.996,
+      "val_exposure_f1": 0.9903,
+      "val_combined_f1": 0.9932
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3692,
+      "val_sharp_f1": 0.996,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.998
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3722,
+      "val_sharp_f1": 0.996,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.998
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3467,
+      "val_sharp_f1": 0.996,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.998
+    }
+  ]
+}

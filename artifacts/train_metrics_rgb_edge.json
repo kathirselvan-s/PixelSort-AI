@@ -1,0 +1,104 @@
+{
+  "variant": "rgb_edge",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "train_samples": 1260,
+  "val_samples": 270,
+  "best_epoch": 9,
+  "best_val_combined_f1": 0.9975,
+  "train_time_sec": 57.36,
+  "calibration": {
+    "sharp_temperature": 0.3415997624397278,
+    "exposure_temperature": 0.3573940396308899,
+    "ece_sharp_before": 0.04118,
+    "ece_sharp_after": 0.00374,
+    "ece_exposure_before": 0.03004,
+    "ece_exposure_after": 5e-05
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3907,
+      "val_sharp_f1": 0.9438,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9719
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5059,
+      "val_sharp_f1": 0.8957,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9478
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4539,
+      "val_sharp_f1": 0.9358,
+      "val_exposure_f1": 0.9964,
+      "val_combined_f1": 0.9661
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4871,
+      "val_sharp_f1": 0.9503,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9752
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4041,
+      "val_sharp_f1": 0.9735,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9868
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3993,
+      "val_sharp_f1": 0.9916,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9958
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4048,
+      "val_sharp_f1": 0.9877,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9939
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3771,
+      "val_sharp_f1": 0.9926,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9963
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3784,
+      "val_sharp_f1": 0.9951,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9975
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3632,
+      "val_sharp_f1": 0.9951,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9975
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3683,
+      "val_sharp_f1": 0.9951,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9975
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3756,
+      "val_sharp_f1": 0.9951,
+      "val_exposure_f1": 1.0,
+      "val_combined_f1": 0.9975
+    }
+  ]
+}

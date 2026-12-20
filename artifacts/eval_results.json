@@ -1,0 +1,86 @@
+{
+  "classical_baseline": {
+    "samples": 270,
+    "macro_f1": 0.652,
+    "keeper_loss_rate": 0.0,
+    "heavy_blur_leakage": 0.1935,
+    "needs_review_rate": 0.1407,
+    "stage_a_pct": 1.0,
+    "stage_b_pct": 0.0,
+    "decode_s": 0.378,
+    "classify_s": 1.104,
+    "analysis_s": 1.482,
+    "img_per_sec": 182.15,
+    "providers": [
+      "classical_only"
+    ]
+  },
+  "rgb_only_cnn_everywhere": {
+    "samples": 270,
+    "macro_f1": 0.6911,
+    "keeper_loss_rate": 0.0,
+    "heavy_blur_leakage": 0.0,
+    "needs_review_rate": 0.0889,
+    "stage_a_pct": 0.0,
+    "stage_b_pct": 1.0,
+    "decode_s": 0.423,
+    "classify_s": 1.615,
+    "analysis_s": 2.038,
+    "img_per_sec": 132.49,
+    "providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "rgb_edge_cnn_everywhere": {
+    "samples": 270,
+    "macro_f1": 0.7959,
+    "keeper_loss_rate": 0.0,
+    "heavy_blur_leakage": 0.0,
+    "needs_review_rate": 0.1074,
+    "stage_a_pct": 0.0,
+    "stage_b_pct": 1.0,
+    "decode_s": 0.382,
+    "classify_s": 1.274,
+    "analysis_s": 1.656,
+    "img_per_sec": 163.06,
+    "providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "hybrid_cnn_everywhere": {
+    "samples": 270,
+    "macro_f1": 0.6817,
+    "keeper_loss_rate": 0.0,
+    "heavy_blur_leakage": 0.0,
+    "needs_review_rate": 0.0444,
+    "stage_a_pct": 0.0,
+    "stage_b_pct": 1.0,
+    "decode_s": 0.393,
+    "classify_s": 1.25,
+    "analysis_s": 1.643,
+    "img_per_sec": 164.37,
+    "providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "hybrid_cascade": {
+    "samples": 270,
+    "macro_f1": 0.9195,
+    "keeper_loss_rate": 0.0,
+    "heavy_blur_leakage": 0.0,
+    "needs_review_rate": 0.0074,
+    "stage_a_pct": 0.7593,
+    "stage_b_pct": 0.2407,
+    "decode_s": 0.388,
+    "classify_s": 0.817,
+    "analysis_s": 1.205,
+    "img_per_sec": 223.99,
+    "providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  }
+}
